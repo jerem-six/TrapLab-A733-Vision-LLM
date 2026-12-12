@@ -1,0 +1,129 @@
+{"elapsed_s": 5.272600808995776, "data": {"index": 0, "content": " A", "tokens": [362], "stop": false, "id_slot": -1, "tokens_predicted": 1, "tokens_evaluated": 29}}
+{"elapsed_s": 5.72474393498851, "data": {"index": 0, "content": " page", "tokens": [2150], "stop": false, "id_slot": -1, "tokens_predicted": 2, "tokens_evaluated": 29}}
+{"elapsed_s": 6.175181063008495, "data": {"index": 0, "content": " fault", "tokens": [14527], "stop": false, "id_slot": -1, "tokens_predicted": 3, "tokens_evaluated": 29}}
+{"elapsed_s": 6.6214180270035286, "data": {"index": 0, "content": " occurs", "tokens": [13666], "stop": false, "id_slot": -1, "tokens_predicted": 4, "tokens_evaluated": 29}}
+{"elapsed_s": 7.066746325988788, "data": {"index": 0, "content": " when", "tokens": [979], "stop": false, "id_slot": -1, "tokens_predicted": 5, "tokens_evaluated": 29}}
+{"elapsed_s": 7.5141908309888095, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 6, "tokens_evaluated": 29}}
+{"elapsed_s": 7.958908047003206, "data": {"index": 0, "content": " OS", "tokens": [10085], "stop": false, "id_slot": -1, "tokens_predicted": 7, "tokens_evaluated": 29}}
+{"elapsed_s": 8.404977803002112, "data": {"index": 0, "content": " needs", "tokens": [3880], "stop": false, "id_slot": -1, "tokens_predicted": 8, "tokens_evaluated": 29}}
+{"elapsed_s": 8.85225080800592, "data": {"index": 0, "content": " to", "tokens": [311], "stop": false, "id_slot": -1, "tokens_predicted": 9, "tokens_evaluated": 29}}
+{"elapsed_s": 9.295908650005003, "data": {"index": 0, "content": " access", "tokens": [2615], "stop": false, "id_slot": -1, "tokens_predicted": 10, "tokens_evaluated": 29}}
+{"elapsed_s": 9.744805361988256, "data": {"index": 0, "content": " a", "tokens": [264], "stop": false, "id_slot": -1, "tokens_predicted": 11, "tokens_evaluated": 29}}
+{"elapsed_s": 10.188471453991951, "data": {"index": 0, "content": " memory", "tokens": [4938], "stop": false, "id_slot": -1, "tokens_predicted": 12, "tokens_evaluated": 29}}
+{"elapsed_s": 10.63545862599858, "data": {"index": 0, "content": " location", "tokens": [3728], "stop": false, "id_slot": -1, "tokens_predicted": 13, "tokens_evaluated": 29}}
+{"elapsed_s": 11.087237336003454, "data": {"index": 0, "content": " that", "tokens": [429], "stop": false, "id_slot": -1, "tokens_predicted": 14, "tokens_evaluated": 29}}
+{"elapsed_s": 11.526343306002673, "data": {"index": 0, "content": " is", "tokens": [374], "stop": false, "id_slot": -1, "tokens_predicted": 15, "tokens_evaluated": 29}}
+{"elapsed_s": 11.97480035200715, "data": {"index": 0, "content": " not", "tokens": [537], "stop": false, "id_slot": -1, "tokens_predicted": 16, "tokens_evaluated": 29}}
+{"elapsed_s": 12.419779485004256, "data": {"index": 0, "content": " currently", "tokens": [5023], "stop": false, "id_slot": -1, "tokens_predicted": 17, "tokens_evaluated": 29}}
+{"elapsed_s": 12.86295045199222, "data": {"index": 0, "content": " in", "tokens": [304], "stop": false, "id_slot": -1, "tokens_predicted": 18, "tokens_evaluated": 29}}
+{"elapsed_s": 13.31174816400744, "data": {"index": 0, "content": " physical", "tokens": [6961], "stop": false, "id_slot": -1, "tokens_predicted": 19, "tokens_evaluated": 29}}
+{"elapsed_s": 13.756209921994014, "data": {"index": 0, "content": " memory", "tokens": [4938], "stop": false, "id_slot": -1, "tokens_predicted": 20, "tokens_evaluated": 29}}
+{"elapsed_s": 14.203137510980014, "data": {"index": 0, "content": " (", "tokens": [320], "stop": false, "id_slot": -1, "tokens_predicted": 21, "tokens_evaluated": 29}}
+{"elapsed_s": 14.649892265995732, "data": {"index": 0, "content": "RAM", "tokens": [33905], "stop": false, "id_slot": -1, "tokens_predicted": 22, "tokens_evaluated": 29}}
+{"elapsed_s": 15.095737188996281, "data": {"index": 0, "content": "),", "tokens": [701], "stop": false, "id_slot": -1, "tokens_predicted": 23, "tokens_evaluated": 29}}
+{"elapsed_s": 15.542703986982815, "data": {"index": 0, "content": " so", "tokens": [773], "stop": false, "id_slot": -1, "tokens_predicted": 24, "tokens_evaluated": 29}}
+{"elapsed_s": 15.988005368999438, "data": {"index": 0, "content": " it", "tokens": [432], "stop": false, "id_slot": -1, "tokens_predicted": 25, "tokens_evaluated": 29}}
+{"elapsed_s": 16.431809251982486, "data": {"index": 0, "content": " has", "tokens": [702], "stop": false, "id_slot": -1, "tokens_predicted": 26, "tokens_evaluated": 29}}
+{"elapsed_s": 16.879751589993248, "data": {"index": 0, "content": " to", "tokens": [311], "stop": false, "id_slot": -1, "tokens_predicted": 27, "tokens_evaluated": 29}}
+{"elapsed_s": 17.323912930994993, "data": {"index": 0, "content": " bring", "tokens": [4446], "stop": false, "id_slot": -1, "tokens_predicted": 28, "tokens_evaluated": 29}}
+{"elapsed_s": 17.768909104983322, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 29, "tokens_evaluated": 29}}
+{"elapsed_s": 18.217497359000845, "data": {"index": 0, "content": " page", "tokens": [2150], "stop": false, "id_slot": -1, "tokens_predicted": 30, "tokens_evaluated": 29}}
+{"elapsed_s": 18.660640575981233, "data": {"index": 0, "content": " from", "tokens": [504], "stop": false, "id_slot": -1, "tokens_predicted": 31, "tokens_evaluated": 29}}
+{"elapsed_s": 19.10823691499536, "data": {"index": 0, "content": " disk", "tokens": [13364], "stop": false, "id_slot": -1, "tokens_predicted": 32, "tokens_evaluated": 29}}
+{"elapsed_s": 19.554674337006873, "data": {"index": 0, "content": " (", "tokens": [320], "stop": false, "id_slot": -1, "tokens_predicted": 33, "tokens_evaluated": 29}}
+{"elapsed_s": 20.00325463298941, "data": {"index": 0, "content": "the", "tokens": [1782], "stop": false, "id_slot": -1, "tokens_predicted": 34, "tokens_evaluated": 29}}
+{"elapsed_s": 20.447373598988634, "data": {"index": 0, "content": " hard", "tokens": [2588], "stop": false, "id_slot": -1, "tokens_predicted": 35, "tokens_evaluated": 29}}
+{"elapsed_s": 20.890492732985877, "data": {"index": 0, "content": " drive", "tokens": [6541], "stop": false, "id_slot": -1, "tokens_predicted": 36, "tokens_evaluated": 29}}
+{"elapsed_s": 21.34260102600092, "data": {"index": 0, "content": ")", "tokens": [8], "stop": false, "id_slot": -1, "tokens_predicted": 37, "tokens_evaluated": 29}}
+{"elapsed_s": 21.790188073005993, "data": {"index": 0, "content": " into", "tokens": [1119], "stop": false, "id_slot": -1, "tokens_predicted": 38, "tokens_evaluated": 29}}
+{"elapsed_s": 22.24012970100739, "data": {"index": 0, "content": " RAM", "tokens": [22038], "stop": false, "id_slot": -1, "tokens_predicted": 39, "tokens_evaluated": 29}}
+{"elapsed_s": 22.6874791639857, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 40, "tokens_evaluated": 29}}
+{"elapsed_s": 23.136806167982286, "data": {"index": 0, "content": " A", "tokens": [362], "stop": false, "id_slot": -1, "tokens_predicted": 41, "tokens_evaluated": 29}}
+{"elapsed_s": 23.586045462987386, "data": {"index": 0, "content": " cache", "tokens": [6500], "stop": false, "id_slot": -1, "tokens_predicted": 42, "tokens_evaluated": 29}}
+{"elapsed_s": 24.030210305005312, "data": {"index": 0, "content": " miss", "tokens": [3116], "stop": false, "id_slot": -1, "tokens_predicted": 43, "tokens_evaluated": 29}}
+{"elapsed_s": 24.483657720993506, "data": {"index": 0, "content": " happens", "tokens": [8573], "stop": false, "id_slot": -1, "tokens_predicted": 44, "tokens_evaluated": 29}}
+{"elapsed_s": 24.931269934982993, "data": {"index": 0, "content": " when", "tokens": [979], "stop": false, "id_slot": -1, "tokens_predicted": 45, "tokens_evaluated": 29}}
+{"elapsed_s": 25.382599270000355, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 46, "tokens_evaluated": 29}}
+{"elapsed_s": 25.831105399003718, "data": {"index": 0, "content": " data", "tokens": [821], "stop": false, "id_slot": -1, "tokens_predicted": 47, "tokens_evaluated": 29}}
+{"elapsed_s": 26.27853127900744, "data": {"index": 0, "content": " needed", "tokens": [4362], "stop": false, "id_slot": -1, "tokens_predicted": 48, "tokens_evaluated": 29}}
+{"elapsed_s": 26.725175618979847, "data": {"index": 0, "content": " is", "tokens": [374], "stop": false, "id_slot": -1, "tokens_predicted": 49, "tokens_evaluated": 29}}
+{"elapsed_s": 27.173387290007668, "data": {"index": 0, "content": " not", "tokens": [537], "stop": false, "id_slot": -1, "tokens_predicted": 50, "tokens_evaluated": 29}}
+{"elapsed_s": 27.623969375999877, "data": {"index": 0, "content": " in", "tokens": [304], "stop": false, "id_slot": -1, "tokens_predicted": 51, "tokens_evaluated": 29}}
+{"elapsed_s": 28.07483091999893, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 52, "tokens_evaluated": 29}}
+{"elapsed_s": 28.521013133984525, "data": {"index": 0, "content": " cache", "tokens": [6500], "stop": false, "id_slot": -1, "tokens_predicted": 53, "tokens_evaluated": 29}}
+{"elapsed_s": 28.97093172100722, "data": {"index": 0, "content": " (", "tokens": [320], "stop": false, "id_slot": -1, "tokens_predicted": 54, "tokens_evaluated": 29}}
+{"elapsed_s": 29.4203233080043, "data": {"index": 0, "content": "a", "tokens": [64], "stop": false, "id_slot": -1, "tokens_predicted": 55, "tokens_evaluated": 29}}
+{"elapsed_s": 29.867196646984667, "data": {"index": 0, "content": " small", "tokens": [2613], "stop": false, "id_slot": -1, "tokens_predicted": 56, "tokens_evaluated": 29}}
+{"elapsed_s": 30.316148649988463, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 57, "tokens_evaluated": 29}}
+{"elapsed_s": 30.76577519500279, "data": {"index": 0, "content": " fast", "tokens": [4937], "stop": false, "id_slot": -1, "tokens_predicted": 58, "tokens_evaluated": 29}}
+{"elapsed_s": 31.21516736599733, "data": {"index": 0, "content": " memory", "tokens": [4938], "stop": false, "id_slot": -1, "tokens_predicted": 59, "tokens_evaluated": 29}}
+{"elapsed_s": 31.661039163998794, "data": {"index": 0, "content": " area", "tokens": [3082], "stop": false, "id_slot": -1, "tokens_predicted": 60, "tokens_evaluated": 29}}
+{"elapsed_s": 32.11043504200643, "data": {"index": 0, "content": " within", "tokens": [2878], "stop": false, "id_slot": -1, "tokens_predicted": 61, "tokens_evaluated": 29}}
+{"elapsed_s": 32.56328562600538, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 62, "tokens_evaluated": 29}}
+{"elapsed_s": 33.007966467004735, "data": {"index": 0, "content": " CPU", "tokens": [13940], "stop": false, "id_slot": -1, "tokens_predicted": 63, "tokens_evaluated": 29}}
+{"elapsed_s": 33.45600147199002, "data": {"index": 0, "content": "),", "tokens": [701], "stop": false, "id_slot": -1, "tokens_predicted": 64, "tokens_evaluated": 29}}
+{"elapsed_s": 33.90910893099499, "data": {"index": 0, "content": " but", "tokens": [714], "stop": false, "id_slot": -1, "tokens_predicted": 65, "tokens_evaluated": 29}}
+{"elapsed_s": 34.35534897798789, "data": {"index": 0, "content": " it", "tokens": [432], "stop": false, "id_slot": -1, "tokens_predicted": 66, "tokens_evaluated": 29}}
+{"elapsed_s": 34.80337860799045, "data": {"index": 0, "content": " is", "tokens": [374], "stop": false, "id_slot": -1, "tokens_predicted": 67, "tokens_evaluated": 29}}
+{"elapsed_s": 35.250576405000174, "data": {"index": 0, "content": " still", "tokens": [2058], "stop": false, "id_slot": -1, "tokens_predicted": 68, "tokens_evaluated": 29}}
+{"elapsed_s": 35.69402982998872, "data": {"index": 0, "content": " in", "tokens": [304], "stop": false, "id_slot": -1, "tokens_predicted": 69, "tokens_evaluated": 29}}
+{"elapsed_s": 36.1398580870009, "data": {"index": 0, "content": " physical", "tokens": [6961], "stop": false, "id_slot": -1, "tokens_predicted": 70, "tokens_evaluated": 29}}
+{"elapsed_s": 36.585811509983614, "data": {"index": 0, "content": " memory", "tokens": [4938], "stop": false, "id_slot": -1, "tokens_predicted": 71, "tokens_evaluated": 29}}
+{"elapsed_s": 37.0320369740075, "data": {"index": 0, "content": " (", "tokens": [320], "stop": false, "id_slot": -1, "tokens_predicted": 72, "tokens_evaluated": 29}}
+{"elapsed_s": 37.479637103999266, "data": {"index": 0, "content": "RAM", "tokens": [33905], "stop": false, "id_slot": -1, "tokens_predicted": 73, "tokens_evaluated": 29}}
+{"elapsed_s": 37.92455219500698, "data": {"index": 0, "content": ").", "tokens": [568], "stop": false, "id_slot": -1, "tokens_predicted": 74, "tokens_evaluated": 29}}
+{"elapsed_s": 38.37234490798437, "data": {"index": 0, "content": " For", "tokens": [1752], "stop": false, "id_slot": -1, "tokens_predicted": 75, "tokens_evaluated": 29}}
+{"elapsed_s": 38.818287539994344, "data": {"index": 0, "content": " example", "tokens": [3110], "stop": false, "id_slot": -1, "tokens_predicted": 76, "tokens_evaluated": 29}}
+{"elapsed_s": 39.26090204899083, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 77, "tokens_evaluated": 29}}
+{"elapsed_s": 39.710461968992604, "data": {"index": 0, "content": " if", "tokens": [421], "stop": false, "id_slot": -1, "tokens_predicted": 78, "tokens_evaluated": 29}}
+{"elapsed_s": 40.15637997500016, "data": {"index": 0, "content": " you", "tokens": [498], "stop": false, "id_slot": -1, "tokens_predicted": 79, "tokens_evaluated": 29}}
+{"elapsed_s": 40.60025019198656, "data": {"index": 0, "content": " run", "tokens": [1598], "stop": false, "id_slot": -1, "tokens_predicted": 80, "tokens_evaluated": 29}}
+{"elapsed_s": 41.049320029007504, "data": {"index": 0, "content": " a", "tokens": [264], "stop": false, "id_slot": -1, "tokens_predicted": 81, "tokens_evaluated": 29}}
+{"elapsed_s": 41.492868703993736, "data": {"index": 0, "content": " program", "tokens": [2025], "stop": false, "id_slot": -1, "tokens_predicted": 82, "tokens_evaluated": 29}}
+{"elapsed_s": 41.94311878998997, "data": {"index": 0, "content": " that", "tokens": [429], "stop": false, "id_slot": -1, "tokens_predicted": 83, "tokens_evaluated": 29}}
+{"elapsed_s": 42.385919591004495, "data": {"index": 0, "content": " uses", "tokens": [5711], "stop": false, "id_slot": -1, "tokens_predicted": 84, "tokens_evaluated": 29}}
+{"elapsed_s": 42.82970422398648, "data": {"index": 0, "content": " a", "tokens": [264], "stop": false, "id_slot": -1, "tokens_predicted": 85, "tokens_evaluated": 29}}
+{"elapsed_s": 43.27927956098574, "data": {"index": 0, "content": " lot", "tokens": [2696], "stop": false, "id_slot": -1, "tokens_predicted": 86, "tokens_evaluated": 29}}
+{"elapsed_s": 43.722660901985364, "data": {"index": 0, "content": " of", "tokens": [315], "stop": false, "id_slot": -1, "tokens_predicted": 87, "tokens_evaluated": 29}}
+{"elapsed_s": 44.168103492993396, "data": {"index": 0, "content": " memory", "tokens": [4938], "stop": false, "id_slot": -1, "tokens_predicted": 88, "tokens_evaluated": 29}}
+{"elapsed_s": 44.61439399898518, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 89, "tokens_evaluated": 29}}
+{"elapsed_s": 45.059198089002166, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 90, "tokens_evaluated": 29}}
+{"elapsed_s": 45.5112352159922, "data": {"index": 0, "content": " OS", "tokens": [10085], "stop": false, "id_slot": -1, "tokens_predicted": 91, "tokens_evaluated": 29}}
+{"elapsed_s": 45.95196814299561, "data": {"index": 0, "content": " might", "tokens": [2578], "stop": false, "id_slot": -1, "tokens_predicted": 92, "tokens_evaluated": 29}}
+{"elapsed_s": 46.397711525001796, "data": {"index": 0, "content": " have", "tokens": [614], "stop": false, "id_slot": -1, "tokens_predicted": 93, "tokens_evaluated": 29}}
+{"elapsed_s": 46.844763197004795, "data": {"index": 0, "content": " to", "tokens": [311], "stop": false, "id_slot": -1, "tokens_predicted": 94, "tokens_evaluated": 29}}
+{"elapsed_s": 47.28958228699048, "data": {"index": 0, "content": " page", "tokens": [2150], "stop": false, "id_slot": -1, "tokens_predicted": 95, "tokens_evaluated": 29}}
+{"elapsed_s": 47.7342901279917, "data": {"index": 0, "content": " in", "tokens": [304], "stop": false, "id_slot": -1, "tokens_predicted": 96, "tokens_evaluated": 29}}
+{"elapsed_s": 48.18199475799338, "data": {"index": 0, "content": " a", "tokens": [264], "stop": false, "id_slot": -1, "tokens_predicted": 97, "tokens_evaluated": 29}}
+{"elapsed_s": 48.62550339198788, "data": {"index": 0, "content": " page", "tokens": [2150], "stop": false, "id_slot": -1, "tokens_predicted": 98, "tokens_evaluated": 29}}
+{"elapsed_s": 49.07295810498181, "data": {"index": 0, "content": " from", "tokens": [504], "stop": false, "id_slot": -1, "tokens_predicted": 99, "tokens_evaluated": 29}}
+{"elapsed_s": 49.519640110986074, "data": {"index": 0, "content": " disk", "tokens": [13364], "stop": false, "id_slot": -1, "tokens_predicted": 100, "tokens_evaluated": 29}}
+{"elapsed_s": 49.9689420729992, "data": {"index": 0, "content": " to", "tokens": [311], "stop": false, "id_slot": -1, "tokens_predicted": 101, "tokens_evaluated": 29}}
+{"elapsed_s": 50.419809991988586, "data": {"index": 0, "content": " RAM", "tokens": [22038], "stop": false, "id_slot": -1, "tokens_predicted": 102, "tokens_evaluated": 29}}
+{"elapsed_s": 50.86594974799664, "data": {"index": 0, "content": " because", "tokens": [1576], "stop": false, "id_slot": -1, "tokens_predicted": 103, "tokens_evaluated": 29}}
+{"elapsed_s": 51.318114748981316, "data": {"index": 0, "content": " it", "tokens": [432], "stop": false, "id_slot": -1, "tokens_predicted": 104, "tokens_evaluated": 29}}
+{"elapsed_s": 51.76679341998533, "data": {"index": 0, "content": "'s", "tokens": [594], "stop": false, "id_slot": -1, "tokens_predicted": 105, "tokens_evaluated": 29}}
+{"elapsed_s": 52.2175040889997, "data": {"index": 0, "content": " not", "tokens": [537], "stop": false, "id_slot": -1, "tokens_predicted": 106, "tokens_evaluated": 29}}
+{"elapsed_s": 52.664994760998525, "data": {"index": 0, "content": " there", "tokens": [1052], "stop": false, "id_slot": -1, "tokens_predicted": 107, "tokens_evaluated": 29}}
+{"elapsed_s": 53.11441455598106, "data": {"index": 0, "content": " yet", "tokens": [3602], "stop": false, "id_slot": -1, "tokens_predicted": 108, "tokens_evaluated": 29}}
+{"elapsed_s": 53.56016789600835, "data": {"index": 0, "content": " (", "tokens": [320], "stop": false, "id_slot": -1, "tokens_predicted": 109, "tokens_evaluated": 29}}
+{"elapsed_s": 54.009404857992195, "data": {"index": 0, "content": "page", "tokens": [2893], "stop": false, "id_slot": -1, "tokens_predicted": 110, "tokens_evaluated": 29}}
+{"elapsed_s": 54.46323439999833, "data": {"index": 0, "content": " fault", "tokens": [14527], "stop": false, "id_slot": -1, "tokens_predicted": 111, "tokens_evaluated": 29}}
+{"elapsed_s": 54.90688586598844, "data": {"index": 0, "content": ").", "tokens": [568], "stop": false, "id_slot": -1, "tokens_predicted": 112, "tokens_evaluated": 29}}
+{"elapsed_s": 55.35583095398033, "data": {"index": 0, "content": " If", "tokens": [1416], "stop": false, "id_slot": -1, "tokens_predicted": 113, "tokens_evaluated": 29}}
+{"elapsed_s": 55.80884057900403, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 114, "tokens_evaluated": 29}}
+{"elapsed_s": 56.256081583997, "data": {"index": 0, "content": " program", "tokens": [2025], "stop": false, "id_slot": -1, "tokens_predicted": 115, "tokens_evaluated": 29}}
+{"elapsed_s": 56.70507825500681, "data": {"index": 0, "content": " needs", "tokens": [3880], "stop": false, "id_slot": -1, "tokens_predicted": 116, "tokens_evaluated": 29}}
+{"elapsed_s": 57.15357959299581, "data": {"index": 0, "content": " data", "tokens": [821], "stop": false, "id_slot": -1, "tokens_predicted": 117, "tokens_evaluated": 29}}
+{"elapsed_s": 57.59892505800235, "data": {"index": 0, "content": " that", "tokens": [429], "stop": false, "id_slot": -1, "tokens_predicted": 118, "tokens_evaluated": 29}}
+{"elapsed_s": 58.04919193600654, "data": {"index": 0, "content": "'s", "tokens": [594], "stop": false, "id_slot": -1, "tokens_predicted": 119, "tokens_evaluated": 29}}
+{"elapsed_s": 58.49744156500674, "data": {"index": 0, "content": " in", "tokens": [304], "stop": false, "id_slot": -1, "tokens_predicted": 120, "tokens_evaluated": 29}}
+{"elapsed_s": 58.94770002600853, "data": {"index": 0, "content": " RAM", "tokens": [22038], "stop": false, "id_slot": -1, "tokens_predicted": 121, "tokens_evaluated": 29}}
+{"elapsed_s": 59.39674323800136, "data": {"index": 0, "content": " but", "tokens": [714], "stop": false, "id_slot": -1, "tokens_predicted": 122, "tokens_evaluated": 29}}
+{"elapsed_s": 59.84750836598687, "data": {"index": 0, "content": " not", "tokens": [537], "stop": false, "id_slot": -1, "tokens_predicted": 123, "tokens_evaluated": 29}}
+{"elapsed_s": 60.295493329002056, "data": {"index": 0, "content": " in", "tokens": [304], "stop": false, "id_slot": -1, "tokens_predicted": 124, "tokens_evaluated": 29}}
+{"elapsed_s": 60.744900290999794, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 125, "tokens_evaluated": 29}}
+{"elapsed_s": 61.191529297007946, "data": {"index": 0, "content": " CPU", "tokens": [13940], "stop": false, "id_slot": -1, "tokens_predicted": 126, "tokens_evaluated": 29}}
+{"elapsed_s": 61.642753964988515, "data": {"index": 0, "content": "'s", "tokens": [594], "stop": false, "id_slot": -1, "tokens_predicted": 127, "tokens_evaluated": 29}}
+{"elapsed_s": 62.08914522099076, "data": {"index": 0, "content": " cache", "tokens": [6500], "stop": false, "id_slot": -1, "tokens_predicted": 128, "tokens_evaluated": 29}}
+{"elapsed_s": 62.089663263002876, "data": {"index": 0, "content": "", "tokens": [], "id_slot": 0, "stop": true, "model": "/home/dev0/trix/ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f", "tokens_predicted": 128, "tokens_evaluated": 29, "generation_settings": {"seed": 1234, "temperature": 0.0, "dynatemp_range": 0.0, "dynatemp_exponent": 1.0, "top_k": 40, "top_p": 0.949999988079071, "min_p": 0.05000000074505806, "top_n_sigma": -1.0, "xtc_probability": 0.0, "xtc_threshold": 0.10000000149011612, "typical_p": 1.0, "repeat_last_n": 64, "repeat_penalty": 1.0, "presence_penalty": 0.0, "frequency_penalty": 0.0, "dry_multiplier": 0.0, "dry_base": 1.75, "dry_allowed_length": 2, "dry_penalty_last_n": 64, "dry_sequence_breakers": ["\n", ":", "\"", "*"], "mirostat": 0, "mirostat_tau": 5.0, "mirostat_eta": 0.10000000149011612, "adaptive_target": -1.0, "adaptive_decay": 0.8999999761581421, "stop": [], "max_tokens": 128, "n_predict": 128, "n_keep": 0, "n_discard": 0, "ignore_eos": true, "stream": true, "logit_bias": [{"bias": null, "token": 128247}, {"bias": null, "token": 151643}, {"bias": null, "token": 151645}, {"bias": null, "token": 151662}, {"bias": null, "token": 151663}, {"bias": null, "token": 151664}], "n_probs": 0, "min_keep": 0, "grammar": "", "grammar_lazy": false, "grammar_triggers": [], "preserved_tokens": [], "chat_format": "Content-only", "reasoning_format": "deepseek", "reasoning_in_content": false, "generation_prompt": "", "samplers": ["penalties", "dry", "top_n_sigma", "top_k", "typ_p", "top_p", "min_p", "xtc", "temperature"], "speculative.types": "none", "timings_per_token": false, "post_sampling_probs": false, "backend_sampling": false, "lora": []}, "prompt": "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:", "has_new_line": false, "truncated": false, "stop_type": "limit", "stopping_word": "", "tokens_cached": 156, "timings": {"cache_n": 0, "prompt_n": 29, "prompt_ms": 5268.83, "prompt_per_token_ms": 181.68379310344827, "prompt_per_second": 5.5040682656301305, "predicted_n": 128, "predicted_ms": 56816.825, "predicted_per_token_ms": 447.3765748031496, "predicted_per_second": 2.2352533778506634}}}

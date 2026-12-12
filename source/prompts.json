@@ -1,0 +1,5 @@
+[
+  "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:",
+  "Question: A workshop has three shelves holding 12, 18 and 24 parts. A quarter of the parts are discarded and another 9 usable parts are added. How many usable parts are there now? State whether this data gives a whole-number answer, and explain why. Answer:",
+  "Question: Give a short, practical troubleshooting procedure for a Linux program that runs correctly on one machine but crashes on another. Explain what evidence each step collects. Answer:"
+]

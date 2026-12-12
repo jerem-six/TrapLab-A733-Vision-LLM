@@ -1,0 +1,129 @@
+{"elapsed_s": 10.776427926000906, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 1, "tokens_evaluated": 61}}
+{"elapsed_s": 11.221486057998845, "data": {"index": 0, "content": "3", "tokens": [18], "stop": false, "id_slot": -1, "tokens_predicted": 2, "tokens_evaluated": 61}}
+{"elapsed_s": 11.669991228991421, "data": {"index": 0, "content": "0", "tokens": [15], "stop": false, "id_slot": -1, "tokens_predicted": 3, "tokens_evaluated": 61}}
+{"elapsed_s": 12.113212528987788, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 4, "tokens_evaluated": 61}}
+{"elapsed_s": 12.565119654987939, "data": {"index": 0, "content": " Why", "tokens": [8429], "stop": false, "id_slot": -1, "tokens_predicted": 5, "tokens_evaluated": 61}}
+{"elapsed_s": 13.017122739984188, "data": {"index": 0, "content": "?\n\n", "tokens": [1939], "stop": false, "id_slot": -1, "tokens_predicted": 6, "tokens_evaluated": 61}}
+{"elapsed_s": 13.46630761900451, "data": {"index": 0, "content": "Answer", "tokens": [16141], "stop": false, "id_slot": -1, "tokens_predicted": 7, "tokens_evaluated": 61}}
+{"elapsed_s": 13.91803916200297, "data": {"index": 0, "content": ":", "tokens": [25], "stop": false, "id_slot": -1, "tokens_predicted": 8, "tokens_evaluated": 61}}
+{"elapsed_s": 14.36347404398839, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 9, "tokens_evaluated": 61}}
+{"elapsed_s": 14.811594589991728, "data": {"index": 0, "content": "3", "tokens": [18], "stop": false, "id_slot": -1, "tokens_predicted": 10, "tokens_evaluated": 61}}
+{"elapsed_s": 15.256598138978006, "data": {"index": 0, "content": "0", "tokens": [15], "stop": false, "id_slot": -1, "tokens_predicted": 11, "tokens_evaluated": 61}}
+{"elapsed_s": 15.708958056988195, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 12, "tokens_evaluated": 61}}
+{"elapsed_s": 16.155488603981212, "data": {"index": 0, "content": " Why", "tokens": [8429], "stop": false, "id_slot": -1, "tokens_predicted": 13, "tokens_evaluated": 61}}
+{"elapsed_s": 16.60571398198954, "data": {"index": 0, "content": "?\n\n", "tokens": [1939], "stop": false, "id_slot": -1, "tokens_predicted": 14, "tokens_evaluated": 61}}
+{"elapsed_s": 17.05244852998294, "data": {"index": 0, "content": "Okay", "tokens": [32313], "stop": false, "id_slot": -1, "tokens_predicted": 15, "tokens_evaluated": 61}}
+{"elapsed_s": 17.50382748999982, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 16, "tokens_evaluated": 61}}
+{"elapsed_s": 17.950703954003984, "data": {"index": 0, "content": " let", "tokens": [1077], "stop": false, "id_slot": -1, "tokens_predicted": 17, "tokens_evaluated": 61}}
+{"elapsed_s": 18.4003947909805, "data": {"index": 0, "content": "'s", "tokens": [594], "stop": false, "id_slot": -1, "tokens_predicted": 18, "tokens_evaluated": 61}}
+{"elapsed_s": 18.849951126991073, "data": {"index": 0, "content": " try", "tokens": [1430], "stop": false, "id_slot": -1, "tokens_predicted": 19, "tokens_evaluated": 61}}
+{"elapsed_s": 19.2980539650016, "data": {"index": 0, "content": " to", "tokens": [311], "stop": false, "id_slot": -1, "tokens_predicted": 20, "tokens_evaluated": 61}}
+{"elapsed_s": 19.747892717976356, "data": {"index": 0, "content": " figure", "tokens": [7071], "stop": false, "id_slot": -1, "tokens_predicted": 21, "tokens_evaluated": 61}}
+{"elapsed_s": 20.19773022198933, "data": {"index": 0, "content": " out", "tokens": [700], "stop": false, "id_slot": -1, "tokens_predicted": 22, "tokens_evaluated": 61}}
+{"elapsed_s": 20.650302347989054, "data": {"index": 0, "content": " this", "tokens": [419], "stop": false, "id_slot": -1, "tokens_predicted": 23, "tokens_evaluated": 61}}
+{"elapsed_s": 21.091539440996712, "data": {"index": 0, "content": " problem", "tokens": [3491], "stop": false, "id_slot": -1, "tokens_predicted": 24, "tokens_evaluated": 61}}
+{"elapsed_s": 21.541436318977503, "data": {"index": 0, "content": " step", "tokens": [3019], "stop": false, "id_slot": -1, "tokens_predicted": 25, "tokens_evaluated": 61}}
+{"elapsed_s": 21.990387989993906, "data": {"index": 0, "content": " by", "tokens": [553], "stop": false, "id_slot": -1, "tokens_predicted": 26, "tokens_evaluated": 61}}
+{"elapsed_s": 22.442168115987442, "data": {"index": 0, "content": " step", "tokens": [3019], "stop": false, "id_slot": -1, "tokens_predicted": 27, "tokens_evaluated": 61}}
+{"elapsed_s": 22.888060539989965, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 28, "tokens_evaluated": 61}}
+{"elapsed_s": 23.3374544599792, "data": {"index": 0, "content": " So", "tokens": [2055], "stop": false, "id_slot": -1, "tokens_predicted": 29, "tokens_evaluated": 61}}
+{"elapsed_s": 23.783092925004894, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 30, "tokens_evaluated": 61}}
+{"elapsed_s": 24.2319563869969, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 31, "tokens_evaluated": 61}}
+{"elapsed_s": 24.678840184002183, "data": {"index": 0, "content": " workshop", "tokens": [25073], "stop": false, "id_slot": -1, "tokens_predicted": 32, "tokens_evaluated": 61}}
+{"elapsed_s": 25.13074239398702, "data": {"index": 0, "content": " has", "tokens": [702], "stop": false, "id_slot": -1, "tokens_predicted": 33, "tokens_evaluated": 61}}
+{"elapsed_s": 25.579823148000287, "data": {"index": 0, "content": " three", "tokens": [2326], "stop": false, "id_slot": -1, "tokens_predicted": 34, "tokens_evaluated": 61}}
+{"elapsed_s": 26.03016594197834, "data": {"index": 0, "content": " shelves", "tokens": [35210], "stop": false, "id_slot": -1, "tokens_predicted": 35, "tokens_evaluated": 61}}
+{"elapsed_s": 26.477584238979034, "data": {"index": 0, "content": " with", "tokens": [448], "stop": false, "id_slot": -1, "tokens_predicted": 36, "tokens_evaluated": 61}}
+{"elapsed_s": 26.920666080986848, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 37, "tokens_evaluated": 61}}
+{"elapsed_s": 27.368322544993134, "data": {"index": 0, "content": "1", "tokens": [16], "stop": false, "id_slot": -1, "tokens_predicted": 38, "tokens_evaluated": 61}}
+{"elapsed_s": 27.813136301992927, "data": {"index": 0, "content": "2", "tokens": [17], "stop": false, "id_slot": -1, "tokens_predicted": 39, "tokens_evaluated": 61}}
+{"elapsed_s": 28.261533597978996, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 40, "tokens_evaluated": 61}}
+{"elapsed_s": 28.708330478984863, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 41, "tokens_evaluated": 61}}
+{"elapsed_s": 29.153959859977476, "data": {"index": 0, "content": "1", "tokens": [16], "stop": false, "id_slot": -1, "tokens_predicted": 42, "tokens_evaluated": 61}}
+{"elapsed_s": 29.59934765897924, "data": {"index": 0, "content": "8", "tokens": [23], "stop": false, "id_slot": -1, "tokens_predicted": 43, "tokens_evaluated": 61}}
+{"elapsed_s": 30.044733540999005, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 44, "tokens_evaluated": 61}}
+{"elapsed_s": 30.486961091984995, "data": {"index": 0, "content": " and", "tokens": [323], "stop": false, "id_slot": -1, "tokens_predicted": 45, "tokens_evaluated": 61}}
+{"elapsed_s": 30.935098179994384, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 46, "tokens_evaluated": 61}}
+{"elapsed_s": 31.381137643998954, "data": {"index": 0, "content": "2", "tokens": [17], "stop": false, "id_slot": -1, "tokens_predicted": 47, "tokens_evaluated": 61}}
+{"elapsed_s": 31.825429777003592, "data": {"index": 0, "content": "4", "tokens": [19], "stop": false, "id_slot": -1, "tokens_predicted": 48, "tokens_evaluated": 61}}
+{"elapsed_s": 32.27792486199178, "data": {"index": 0, "content": " parts", "tokens": [5479], "stop": false, "id_slot": -1, "tokens_predicted": 49, "tokens_evaluated": 61}}
+{"elapsed_s": 32.71689424899523, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 50, "tokens_evaluated": 61}}
+{"elapsed_s": 33.16522058600094, "data": {"index": 0, "content": " First", "tokens": [5512], "stop": false, "id_slot": -1, "tokens_predicted": 51, "tokens_evaluated": 61}}
+{"elapsed_s": 33.61005409399513, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 52, "tokens_evaluated": 61}}
+{"elapsed_s": 34.05409947698354, "data": {"index": 0, "content": " I", "tokens": [358], "stop": false, "id_slot": -1, "tokens_predicted": 53, "tokens_evaluated": 61}}
+{"elapsed_s": 34.50348047999432, "data": {"index": 0, "content": " need", "tokens": [1184], "stop": false, "id_slot": -1, "tokens_predicted": 54, "tokens_evaluated": 61}}
+{"elapsed_s": 34.94816673800233, "data": {"index": 0, "content": " to", "tokens": [311], "stop": false, "id_slot": -1, "tokens_predicted": 55, "tokens_evaluated": 61}}
+{"elapsed_s": 35.392817994987126, "data": {"index": 0, "content": " find", "tokens": [1477], "stop": false, "id_slot": -1, "tokens_predicted": 56, "tokens_evaluated": 61}}
+{"elapsed_s": 35.840613916981965, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 57, "tokens_evaluated": 61}}
+{"elapsed_s": 36.28452434198698, "data": {"index": 0, "content": " total", "tokens": [2790], "stop": false, "id_slot": -1, "tokens_predicted": 58, "tokens_evaluated": 61}}
+{"elapsed_s": 36.731258055981016, "data": {"index": 0, "content": " number", "tokens": [1372], "stop": false, "id_slot": -1, "tokens_predicted": 59, "tokens_evaluated": 61}}
+{"elapsed_s": 37.17683572898386, "data": {"index": 0, "content": " of", "tokens": [315], "stop": false, "id_slot": -1, "tokens_predicted": 60, "tokens_evaluated": 61}}
+{"elapsed_s": 37.624771275004605, "data": {"index": 0, "content": " parts", "tokens": [5479], "stop": false, "id_slot": -1, "tokens_predicted": 61, "tokens_evaluated": 61}}
+{"elapsed_s": 38.07272765500238, "data": {"index": 0, "content": " before", "tokens": [1573], "stop": false, "id_slot": -1, "tokens_predicted": 62, "tokens_evaluated": 61}}
+{"elapsed_s": 38.516608746984275, "data": {"index": 0, "content": " any", "tokens": [894], "stop": false, "id_slot": -1, "tokens_predicted": 63, "tokens_evaluated": 61}}
+{"elapsed_s": 38.96384958497947, "data": {"index": 0, "content": " are", "tokens": [525], "stop": false, "id_slot": -1, "tokens_predicted": 64, "tokens_evaluated": 61}}
+{"elapsed_s": 39.409333341987804, "data": {"index": 0, "content": " discarded", "tokens": [43210], "stop": false, "id_slot": -1, "tokens_predicted": 65, "tokens_evaluated": 61}}
+{"elapsed_s": 39.85412393297884, "data": {"index": 0, "content": " or", "tokens": [476], "stop": false, "id_slot": -1, "tokens_predicted": 66, "tokens_evaluated": 61}}
+{"elapsed_s": 40.30178218797664, "data": {"index": 0, "content": " added", "tokens": [3694], "stop": false, "id_slot": -1, "tokens_predicted": 67, "tokens_evaluated": 61}}
+{"elapsed_s": 40.74779236098402, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 68, "tokens_evaluated": 61}}
+{"elapsed_s": 41.20201565200114, "data": {"index": 0, "content": " Let", "tokens": [6771], "stop": false, "id_slot": -1, "tokens_predicted": 69, "tokens_evaluated": 61}}
+{"elapsed_s": 41.645147576986346, "data": {"index": 0, "content": " me", "tokens": [752], "stop": false, "id_slot": -1, "tokens_predicted": 70, "tokens_evaluated": 61}}
+{"elapsed_s": 42.093423165002605, "data": {"index": 0, "content": " add", "tokens": [912], "stop": false, "id_slot": -1, "tokens_predicted": 71, "tokens_evaluated": 61}}
+{"elapsed_s": 42.54406666799332, "data": {"index": 0, "content": " those", "tokens": [1846], "stop": false, "id_slot": -1, "tokens_predicted": 72, "tokens_evaluated": 61}}
+{"elapsed_s": 42.990225714980625, "data": {"index": 0, "content": " up", "tokens": [705], "stop": false, "id_slot": -1, "tokens_predicted": 73, "tokens_evaluated": 61}}
+{"elapsed_s": 43.440923510002904, "data": {"index": 0, "content": ":", "tokens": [25], "stop": false, "id_slot": -1, "tokens_predicted": 74, "tokens_evaluated": 61}}
+{"elapsed_s": 43.891647053998895, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 75, "tokens_evaluated": 61}}
+{"elapsed_s": 44.339900641993154, "data": {"index": 0, "content": "1", "tokens": [16], "stop": false, "id_slot": -1, "tokens_predicted": 76, "tokens_evaluated": 61}}
+{"elapsed_s": 44.78734777198406, "data": {"index": 0, "content": "2", "tokens": [17], "stop": false, "id_slot": -1, "tokens_predicted": 77, "tokens_evaluated": 61}}
+{"elapsed_s": 45.236862107994966, "data": {"index": 0, "content": " +", "tokens": [488], "stop": false, "id_slot": -1, "tokens_predicted": 78, "tokens_evaluated": 61}}
+{"elapsed_s": 45.68555915399338, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 79, "tokens_evaluated": 61}}
+{"elapsed_s": 46.135111573996255, "data": {"index": 0, "content": "1", "tokens": [16], "stop": false, "id_slot": -1, "tokens_predicted": 80, "tokens_evaluated": 61}}
+{"elapsed_s": 46.582497579976916, "data": {"index": 0, "content": "8", "tokens": [23], "stop": false, "id_slot": -1, "tokens_predicted": 81, "tokens_evaluated": 61}}
+{"elapsed_s": 47.03396728998632, "data": {"index": 0, "content": " +", "tokens": [488], "stop": false, "id_slot": -1, "tokens_predicted": 82, "tokens_evaluated": 61}}
+{"elapsed_s": 47.4814010449918, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 83, "tokens_evaluated": 61}}
+{"elapsed_s": 47.929923923977185, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 84, "tokens_evaluated": 61}}
+{"elapsed_s": 48.37740417898749, "data": {"index": 0, "content": " Hmm", "tokens": [88190], "stop": false, "id_slot": -1, "tokens_predicted": 85, "tokens_evaluated": 61}}
+{"elapsed_s": 48.82622264200472, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 86, "tokens_evaluated": 61}}
+{"elapsed_s": 49.276023852988146, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 87, "tokens_evaluated": 61}}
+{"elapsed_s": 49.72280102598597, "data": {"index": 0, "content": "1", "tokens": [16], "stop": false, "id_slot": -1, "tokens_predicted": 88, "tokens_evaluated": 61}}
+{"elapsed_s": 50.17439811100485, "data": {"index": 0, "content": "2", "tokens": [17], "stop": false, "id_slot": -1, "tokens_predicted": 89, "tokens_evaluated": 61}}
+{"elapsed_s": 50.622090616001515, "data": {"index": 0, "content": " plus", "tokens": [5519], "stop": false, "id_slot": -1, "tokens_predicted": 90, "tokens_evaluated": 61}}
+{"elapsed_s": 51.07007882898324, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 91, "tokens_evaluated": 61}}
+{"elapsed_s": 51.517271291988436, "data": {"index": 0, "content": "1", "tokens": [16], "stop": false, "id_slot": -1, "tokens_predicted": 92, "tokens_evaluated": 61}}
+{"elapsed_s": 51.96857746099704, "data": {"index": 0, "content": "8", "tokens": [23], "stop": false, "id_slot": -1, "tokens_predicted": 93, "tokens_evaluated": 61}}
+{"elapsed_s": 52.41677283999161, "data": {"index": 0, "content": " is", "tokens": [374], "stop": false, "id_slot": -1, "tokens_predicted": 94, "tokens_evaluated": 61}}
+{"elapsed_s": 52.867609551001806, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 95, "tokens_evaluated": 61}}
+{"elapsed_s": 53.315793180983746, "data": {"index": 0, "content": "3", "tokens": [18], "stop": false, "id_slot": -1, "tokens_predicted": 96, "tokens_evaluated": 61}}
+{"elapsed_s": 53.76393001899123, "data": {"index": 0, "content": "0", "tokens": [15], "stop": false, "id_slot": -1, "tokens_predicted": 97, "tokens_evaluated": 61}}
+{"elapsed_s": 54.211980856984155, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 98, "tokens_evaluated": 61}}
+{"elapsed_s": 54.6611344019766, "data": {"index": 0, "content": " and", "tokens": [323], "stop": false, "id_slot": -1, "tokens_predicted": 99, "tokens_evaluated": 61}}
+{"elapsed_s": 55.111184904992115, "data": {"index": 0, "content": " then", "tokens": [1221], "stop": false, "id_slot": -1, "tokens_predicted": 100, "tokens_evaluated": 61}}
+{"elapsed_s": 55.5542886639887, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 101, "tokens_evaluated": 61}}
+{"elapsed_s": 56.006032373989, "data": {"index": 0, "content": "3", "tokens": [18], "stop": false, "id_slot": -1, "tokens_predicted": 102, "tokens_evaluated": 61}}
+{"elapsed_s": 56.44732884198311, "data": {"index": 0, "content": "0", "tokens": [15], "stop": false, "id_slot": -1, "tokens_predicted": 103, "tokens_evaluated": 61}}
+{"elapsed_s": 56.89177730798838, "data": {"index": 0, "content": " plus", "tokens": [5519], "stop": false, "id_slot": -1, "tokens_predicted": 104, "tokens_evaluated": 61}}
+{"elapsed_s": 57.33949360498809, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 105, "tokens_evaluated": 61}}
+{"elapsed_s": 57.78345202998025, "data": {"index": 0, "content": "2", "tokens": [17], "stop": false, "id_slot": -1, "tokens_predicted": 106, "tokens_evaluated": 61}}
+{"elapsed_s": 58.22926707798615, "data": {"index": 0, "content": "4", "tokens": [19], "stop": false, "id_slot": -1, "tokens_predicted": 107, "tokens_evaluated": 61}}
+{"elapsed_s": 58.676825332979206, "data": {"index": 0, "content": " is", "tokens": [374], "stop": false, "id_slot": -1, "tokens_predicted": 108, "tokens_evaluated": 61}}
+{"elapsed_s": 59.121431548992405, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 109, "tokens_evaluated": 61}}
+{"elapsed_s": 59.57059288598248, "data": {"index": 0, "content": "5", "tokens": [20], "stop": false, "id_slot": -1, "tokens_predicted": 110, "tokens_evaluated": 61}}
+{"elapsed_s": 60.01509939300013, "data": {"index": 0, "content": "4", "tokens": [19], "stop": false, "id_slot": -1, "tokens_predicted": 111, "tokens_evaluated": 61}}
+{"elapsed_s": 60.46115623298101, "data": {"index": 0, "content": ".", "tokens": [13], "stop": false, "id_slot": -1, "tokens_predicted": 112, "tokens_evaluated": 61}}
+{"elapsed_s": 60.90793727998971, "data": {"index": 0, "content": " So", "tokens": [2055], "stop": false, "id_slot": -1, "tokens_predicted": 113, "tokens_evaluated": 61}}
+{"elapsed_s": 61.35326787098893, "data": {"index": 0, "content": " total", "tokens": [2790], "stop": false, "id_slot": -1, "tokens_predicted": 114, "tokens_evaluated": 61}}
+{"elapsed_s": 61.800427833979484, "data": {"index": 0, "content": " parts", "tokens": [5479], "stop": false, "id_slot": -1, "tokens_predicted": 115, "tokens_evaluated": 61}}
+{"elapsed_s": 62.25028137897607, "data": {"index": 0, "content": " initially", "tokens": [15102], "stop": false, "id_slot": -1, "tokens_predicted": 116, "tokens_evaluated": 61}}
+{"elapsed_s": 62.69172297298792, "data": {"index": 0, "content": " are", "tokens": [525], "stop": false, "id_slot": -1, "tokens_predicted": 117, "tokens_evaluated": 61}}
+{"elapsed_s": 63.13942026899895, "data": {"index": 0, "content": " ", "tokens": [220], "stop": false, "id_slot": -1, "tokens_predicted": 118, "tokens_evaluated": 61}}
+{"elapsed_s": 63.58415627697832, "data": {"index": 0, "content": "5", "tokens": [20], "stop": false, "id_slot": -1, "tokens_predicted": 119, "tokens_evaluated": 61}}
+{"elapsed_s": 64.03190561500378, "data": {"index": 0, "content": "4", "tokens": [19], "stop": false, "id_slot": -1, "tokens_predicted": 120, "tokens_evaluated": 61}}
+{"elapsed_s": 64.47739316298976, "data": {"index": 0, "content": ".\n\n", "tokens": [382], "stop": false, "id_slot": -1, "tokens_predicted": 121, "tokens_evaluated": 61}}
+{"elapsed_s": 64.92059438000433, "data": {"index": 0, "content": "Next", "tokens": [5847], "stop": false, "id_slot": -1, "tokens_predicted": 122, "tokens_evaluated": 61}}
+{"elapsed_s": 65.36893142599729, "data": {"index": 0, "content": ",", "tokens": [11], "stop": false, "id_slot": -1, "tokens_predicted": 123, "tokens_evaluated": 61}}
+{"elapsed_s": 65.8149307659769, "data": {"index": 0, "content": " the", "tokens": [279], "stop": false, "id_slot": -1, "tokens_predicted": 124, "tokens_evaluated": 61}}
+{"elapsed_s": 66.2615398549824, "data": {"index": 0, "content": " problem", "tokens": [3491], "stop": false, "id_slot": -1, "tokens_predicted": 125, "tokens_evaluated": 61}}
+{"elapsed_s": 66.70804206898902, "data": {"index": 0, "content": " says", "tokens": [2727], "stop": false, "id_slot": -1, "tokens_predicted": 126, "tokens_evaluated": 61}}
+{"elapsed_s": 67.15254228498088, "data": {"index": 0, "content": " a", "tokens": [264], "stop": false, "id_slot": -1, "tokens_predicted": 127, "tokens_evaluated": 61}}
+{"elapsed_s": 67.60112991498318, "data": {"index": 0, "content": " quarter", "tokens": [8338], "stop": false, "id_slot": -1, "tokens_predicted": 128, "tokens_evaluated": 61}}
+{"elapsed_s": 67.6017290809832, "data": {"index": 0, "content": "", "tokens": [], "id_slot": 0, "stop": true, "model": "/home/dev0/trix/ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f", "tokens_predicted": 128, "tokens_evaluated": 61, "generation_settings": {"seed": 1234, "temperature": 0.0, "dynatemp_range": 0.0, "dynatemp_exponent": 1.0, "top_k": 40, "top_p": 0.949999988079071, "min_p": 0.05000000074505806, "top_n_sigma": -1.0, "xtc_probability": 0.0, "xtc_threshold": 0.10000000149011612, "typical_p": 1.0, "repeat_last_n": 64, "repeat_penalty": 1.0, "presence_penalty": 0.0, "frequency_penalty": 0.0, "dry_multiplier": 0.0, "dry_base": 1.75, "dry_allowed_length": 2, "dry_penalty_last_n": 64, "dry_sequence_breakers": ["\n", ":", "\"", "*"], "mirostat": 0, "mirostat_tau": 5.0, "mirostat_eta": 0.10000000149011612, "adaptive_target": -1.0, "adaptive_decay": 0.8999999761581421, "stop": [], "max_tokens": 128, "n_predict": 128, "n_keep": 0, "n_discard": 0, "ignore_eos": true, "stream": true, "logit_bias": [{"bias": null, "token": 128247}, {"bias": null, "token": 151643}, {"bias": null, "token": 151645}, {"bias": null, "token": 151662}, {"bias": null, "token": 151663}, {"bias": null, "token": 151664}], "n_probs": 0, "min_keep": 0, "grammar": "", "grammar_lazy": false, "grammar_triggers": [], "preserved_tokens": [], "chat_format": "Content-only", "reasoning_format": "deepseek", "reasoning_in_content": false, "generation_prompt": "", "samplers": ["penalties", "dry", "top_n_sigma", "top_k", "typ_p", "top_p", "min_p", "xtc", "temperature"], "speculative.types": "none", "timings_per_token": false, "post_sampling_probs": false, "backend_sampling": false, "lora": []}, "prompt": "Question: A workshop has three shelves holding 12, 18 and 24 parts. A quarter of the parts are discarded and another 9 usable parts are added. How many usable parts are there now? State whether this data gives a whole-number answer, and explain why. Answer:", "has_new_line": true, "truncated": false, "stop_type": "limit", "stopping_word": "", "tokens_cached": 188, "timings": {"cache_n": 0, "prompt_n": 61, "prompt_ms": 10756.589, "prompt_per_token_ms": 176.33752459016392, "prompt_per_second": 5.670942712415618, "predicted_n": 128, "predicted_ms": 56824.808, "predicted_per_token_ms": 447.43943307086613, "predicted_per_second": 2.234939359583934}}}

@@ -1,0 +1,171 @@
+{
+  "modes": {
+    "both-15": {
+      "trials": 3,
+      "vision": {
+        "fps": 14.997273863247537,
+        "p99_age_ms": 27.367622,
+        "individual_fps": [
+          14.990971528947815,
+          14.997273863247537,
+          15.013940673923118
+        ],
+        "missed": 0,
+        "offered": 1512,
+        "missed_pct": 0.0
+      },
+      "llm": {
+        "ttft_s": 5.917435062001459,
+        "prefill_tok_s": 5.5949949104839405,
+        "decode_tok_s": 2.3843235946456116,
+        "identical_token_sequences": 3
+      },
+      "phases": {
+        "prefill": {
+          "vision_fps": 15.037889486593734,
+          "vision_p99_age_ms": 28.272827
+        },
+        "decode": {
+          "vision_fps": 14.985732996381518,
+          "vision_p99_age_ms": 27.367622
+        }
+      }
+    },
+    "both-30": {
+      "trials": 3,
+      "vision": {
+        "fps": 29.98879671700327,
+        "p99_age_ms": 31.932683,
+        "individual_fps": [
+          29.98597408739381,
+          29.98879671700327,
+          29.99161395516839
+        ],
+        "missed": 10,
+        "offered": 3207,
+        "missed_pct": 0.3118178983473651
+      },
+      "llm": {
+        "ttft_s": 5.995183132006787,
+        "prefill_tok_s": 5.509347526302961,
+        "decode_tok_s": 2.226609939714006,
+        "identical_token_sequences": 3
+      },
+      "phases": {
+        "prefill": {
+          "vision_fps": 29.952087902053734,
+          "vision_p99_age_ms": 29.396165
+        },
+        "decode": {
+          "vision_fps": 29.980850313469578,
+          "vision_p99_age_ms": 32.052965
+        }
+      }
+    },
+    "both-free": {
+      "trials": 3,
+      "vision": {
+        "fps": 46.43249640245273,
+        "p99_age_ms": 31.891818,
+        "individual_fps": [
+          46.188980350471674,
+          46.78521813968619,
+          46.43249640245273
+        ]
+      },
+      "llm": {
+        "ttft_s": 6.162274582980899,
+        "prefill_tok_s": 5.358910601678995,
+        "decode_tok_s": 2.0570181934443417,
+        "identical_token_sequences": 3
+      },
+      "phases": {
+        "prefill": {
+          "vision_fps": 47.81221446112741,
+          "vision_p99_age_ms": 28.223283
+        },
+        "decode": {
+          "vision_fps": 46.14650127309256,
+          "vision_p99_age_ms": 31.909026
+        }
+      }
+    },
+    "llm": {
+      "trials": 3,
+      "llm": {
+        "ttft_s": 5.731798602006165,
+        "prefill_tok_s": 5.760719608145378,
+        "decode_tok_s": 2.5167057328639104,
+        "identical_token_sequences": 3
+      }
+    },
+    "vision-15": {
+      "trials": 3,
+      "vision": {
+        "fps": 14.99992245040093,
+        "p99_age_ms": 20.545101,
+        "individual_fps": [
+          14.99992245040093,
+          14.999941975424457,
+          14.999920150625062
+        ],
+        "missed": 0,
+        "offered": 1122,
+        "missed_pct": 0.0
+      }
+    },
+    "vision-30": {
+      "trials": 3,
+      "vision": {
+        "fps": 29.99983325132684,
+        "p99_age_ms": 20.645051,
+        "individual_fps": [
+          29.99983325132684,
+          29.99975380282045,
+          29.99983535130364
+        ],
+        "missed": 0,
+        "offered": 2247,
+        "missed_pct": 0.0
+      }
+    },
+    "vision-free": {
+      "trials": 3,
+      "vision": {
+        "fps": 51.59944376006024,
+        "p99_age_ms": 20.337881,
+        "individual_fps": [
+          51.55966288642496,
+          51.59944376006024,
+          52.11948167383953
+        ]
+      }
+    }
+  },
+  "endurance": {
+    "condition": "both-30",
+    "vision_core": 7,
+    "llm_core": 6,
+    "window_s": 639.805289306,
+    "vision": {
+      "wall_s": 639.805289306,
+      "delivered": 19194,
+      "fps": 29.999751988327308,
+      "p50_age_ms": 20.998621,
+      "p99_age_ms": 34.15271,
+      "offered": 19194,
+      "missed": 332,
+      "missed_pct": 1.7297072001667189
+    },
+    "llm": {
+      "requests": 10,
+      "ttft_s": 5.985282719513634,
+      "prefill_tok_s": 5.58502662780723,
+      "decode_tok_s": 2.234871540393339,
+      "generated_tokens": 1280,
+      "matching_64_token_prefixes": 10
+    },
+    "peak_c": 76.818
+  },
+  "detection_references_sha256": "221fd1d5abd98406d18d09dcd1c6dd83ad3b841da32c3cd98eaccc11b8205d06"
+}

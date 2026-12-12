@@ -1,0 +1,20 @@
+0.00.000.541 I srv  llama_server: initializing ...
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.014.705 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.015.082 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.016.609 I srv    load_model: loading model '/home/dev0/trix/ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f'
+0.01.398.119 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.06.482.259 I cmn          init: llama threadpool init, n_threads = 1
+0.08.010.681 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.08.028.268 I srv  llama_server: model loaded
+0.08.028.344 I srv  llama_server: listening on http://127.0.0.1:18245
+0.10.221.181 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.10.221.608 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.49.294.400 I slot print_timing: id  0 | task 0 | prompt eval time =   10778.21 ms /    61 tokens (  176.69 ms per token,     5.66 tokens per second)
+0.49.294.476 I slot print_timing: id  0 | task 0 |        eval time =   28294.13 ms /    64 tokens (  449.11 ms per token,     2.23 tokens per second)
+0.49.294.492 I slot print_timing: id  0 | task 0 |       total time =   39072.35 ms /   125 tokens
+0.49.294.509 I slot print_timing: id  0 | task 0 |    graphs reused =         63
+0.49.295.063 I slot      release: id  0 | task 0 | stop processing: n_tokens = 124, truncated = 0
+0.49.362.886 I srv    operator(): operator(): cleaning up before exit...

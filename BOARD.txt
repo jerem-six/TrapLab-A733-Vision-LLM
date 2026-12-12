@@ -1,0 +1,47 @@
+sun60iw2
+Linux 6.6.98-sun60iw2 #1.0.2 SMP PREEMPT Fri Jul 31 16:44:03 UTC 2026 aarch64
+PRETTY_NAME="Orange Pi 1.0.2 Trixie"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.6
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+               total        used        free      shared  buff/cache   available
+Mem:     12456349696   701145088  5014654976   212369408  7082455040 11755204608
+Swap:     6228172800           0  6228172800
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.13.5
+performance
+1008000000
+vipcore
+	linux-vdso.so.1 (0x0000007f87e9d000)
+	libNBGlinker.so => /usr/lib/libNBGlinker.so (0x0000007f87db0000)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000007f87b40000)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000007f87a90000)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000007f87a50000)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000007f87890000)
+	libVIPhal.so => /usr/lib/libVIPhal.so (0x0000007f87870000)
+	/lib/ld-linux-aarch64.so.1 (0x0000007f87e50000)
+	libpthread.so.0 => /lib/aarch64-linux-gnu/libpthread.so.0 (0x0000007f87840000)
+de93bb4a7d86af67bc4ca597d12228b9b21b062601b18f33ca30393a2af4a842  /opt/yolov5/lib/libNBGlinker.so
+6:Last updated: 2026-12-12
+22:| ~/trix/evidence/coexist-20261212 | V35 and Qwen3 4B coexistence screening and endurance evidence |
+29:| ~/trix/scripts/coexist | Prepared-frame vision and Qwen3 4B coexistence harness |
+62:- Indexed the V35 and Qwen3 4B coexistence harness and matched benchmark evidence.
+/home/dev0/trix/experiments/v34
+/home/dev0/trix/experiments/v35
+a29d8519a668a4bfee859ecf8dae45418ee4403a2ae326a97c187e84fbac9720  /home/dev0/trix/v35/yolov5s-quantized-outputs.nb
+	linux-vdso.so.1 (0x0000007fa982a000)
+	libNBGlinker.so => /opt/yolov5/lib/libNBGlinker.so (0x0000007fa9760000)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000007fa94d0000)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000007fa9420000)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000007fa93e0000)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000007fa9220000)
+	libVIPhal.so => /opt/yolov5/lib/libVIPhal.so (0x0000007fa9200000)
+	/lib/ld-linux-aarch64.so.1 (0x0000007fa97e0000)
+	libpthread.so.0 => /lib/aarch64-linux-gnu/libpthread.so.0 (0x0000007fa91d0000)
+648444a26a1aeaec0182c0ba348b7a453134b8ccdf8282a211ce4c0f5e5e51a0  /opt/yolov5/lib/libVIPhal.so

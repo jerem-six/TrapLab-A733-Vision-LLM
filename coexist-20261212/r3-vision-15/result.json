@@ -1,0 +1,16 @@
+{
+  "condition": "vision-15",
+  "vision_core": 7,
+  "llm_core": null,
+  "window_s": 25.000133083,
+  "vision": {
+    "wall_s": 25.000133083,
+    "delivered": 375,
+    "fps": 14.999920150625062,
+    "p50_age_ms": 19.651086,
+    "p99_age_ms": 20.545101,
+    "offered": 374,
+    "missed": 0,
+    "missed_pct": 0.0
+  }
+}

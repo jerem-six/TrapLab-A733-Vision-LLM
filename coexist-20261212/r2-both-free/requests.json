@@ -1,0 +1,43 @@
+[
+  {
+    "start_ns": 153795460817523,
+    "end_ns": 153837416920339,
+    "request": {
+      "prompt": "Question: A workshop has three shelves holding 12, 18 and 24 parts. A quarter of the parts are discarded and another 9 usable parts are added. How many usable parts are there now? State whether this data gives a whole-number answer, and explain why. Answer:",
+      "n_predict": 64,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 11.336446305998834,
+    "wall_s": 41.95555052498821,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 61,
+      "prompt_ms": 11331.177,
+      "prompt_per_token_ms": 185.757,
+      "prompt_per_second": 5.383377207857578,
+      "predicted_n": 64,
+      "predicted_ms": 30616.038,
+      "predicted_per_token_ms": 485.96885714285713,
+      "predicted_per_second": 2.0577450289289554
+    },
+    "text": " 30. Why?\n\nAnswer: 30. Why?\n\nOkay, let's try to figure out this problem step by step. So, the workshop has three shelves with 12, 18, and 24 parts. First, I need to find the total number of parts before any are",
+    "vision_prefill": {
+      "wall_s": 11.336446305,
+      "delivered": 547,
+      "fps": 48.251452464317914,
+      "p50_age_ms": 19.676964,
+      "p99_age_ms": 28.173533
+    },
+    "vision_decode": {
+      "wall_s": 30.619656511,
+      "delivered": 1415,
+      "fps": 46.212144786525165,
+      "p50_age_ms": 20.695421,
+      "p99_age_ms": 31.909026
+    }
+  }
+]

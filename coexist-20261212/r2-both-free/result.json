@@ -1,0 +1,19 @@
+{
+  "condition": "both-free",
+  "vision_core": 7,
+  "llm_core": 6,
+  "window_s": 41.957696855,
+  "vision": {
+    "wall_s": 41.957696855,
+    "delivered": 1963,
+    "fps": 46.78521813968619,
+    "p50_age_ms": 20.552172,
+    "p99_age_ms": 31.829819
+  },
+  "llm": {
+    "requests": 1,
+    "ttft_s": 11.336446305998834,
+    "prefill_tok_s": 5.383377207857578,
+    "decode_tok_s": 2.0577450289289554
+  }
+}

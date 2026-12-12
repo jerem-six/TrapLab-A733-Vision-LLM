@@ -1,0 +1,10 @@
+[
+  "taskset",
+  "-c",
+  "7",
+  "/home/dev0/trix/evidence/coexist-20261212/vision",
+  "/home/dev0/trix/v35/yolov5s-quantized-outputs.nb",
+  "/home/dev0/trix/v34/stream-fixtures",
+  "/home/dev0/trix/evidence/coexist-20261212/r2-both-free",
+  "0"
+]

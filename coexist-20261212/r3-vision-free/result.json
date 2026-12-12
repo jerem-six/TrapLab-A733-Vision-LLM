@@ -1,0 +1,13 @@
+{
+  "condition": "vision-free",
+  "vision_core": 7,
+  "llm_core": null,
+  "window_s": 25.000248624,
+  "vision": {
+    "wall_s": 25.000248624,
+    "delivered": 1303,
+    "fps": 52.11948167383953,
+    "p50_age_ms": 19.142716,
+    "p99_age_ms": 20.216589
+  }
+}

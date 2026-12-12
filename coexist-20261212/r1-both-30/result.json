@@ -1,0 +1,22 @@
+{
+  "condition": "both-30",
+  "vision_core": 7,
+  "llm_core": 6,
+  "window_s": 33.61571637,
+  "vision": {
+    "wall_s": 33.61571637,
+    "delivered": 1008,
+    "fps": 29.98597408739381,
+    "p50_age_ms": 21.037651,
+    "p99_age_ms": 31.775496,
+    "offered": 1008,
+    "missed": 3,
+    "missed_pct": 0.2976190476190476
+  },
+  "llm": {
+    "requests": 1,
+    "ttft_s": 5.296074172016233,
+    "prefill_tok_s": 5.480666759019051,
+    "decode_tok_s": 2.2250298410053717
+  }
+}

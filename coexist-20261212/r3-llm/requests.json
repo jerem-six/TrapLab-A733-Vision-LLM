@@ -1,0 +1,29 @@
+[
+  {
+    "start_ns": 154228889709261,
+    "end_ns": 154259718666064,
+    "request": {
+      "prompt": "Question: Give a short, practical troubleshooting procedure for a Linux program that runs correctly on one machine but crashes on another. Explain what evidence each step collects. Answer:",
+      "n_predict": 64,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.731798602006165,
+    "wall_s": 30.828544720017817,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 33,
+      "prompt_ms": 5728.451,
+      "prompt_per_token_ms": 173.58942424242423,
+      "prompt_per_second": 5.760719608145378,
+      "predicted_n": 64,
+      "predicted_ms": 25094.009,
+      "predicted_per_token_ms": 398.31760317460316,
+      "predicted_per_second": 2.5105593928813845
+    },
+    "text": " \n\nWe are given that a Linux program runs correctly on one machine but crashes on another.\n We need to collect evidence at each step to help diagnose the issue.\n\n Steps:\n\n 1. Check the system logs for error messages.\n    - Evidence: Look for error messages in the system logs (e.g., /var/log"
+  }
+]

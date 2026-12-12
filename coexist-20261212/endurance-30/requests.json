@@ -1,0 +1,472 @@
+[
+  {
+    "start_ns": 154271321456728,
+    "end_ns": 154333476878154,
+    "request": {
+      "prompt": "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.30988856399199,
+    "wall_s": 62.15499030298088,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 29,
+      "prompt_ms": 5305.449,
+      "prompt_per_token_ms": 182.9465172413793,
+      "prompt_per_second": 5.466078365846133,
+      "predicted_n": 128,
+      "predicted_ms": 56843.504,
+      "predicted_per_token_ms": 447.58664566929133,
+      "predicted_per_second": 2.234204281284278
+    },
+    "text": " A page fault occurs when the OS needs to access a memory location that is not currently in physical memory (RAM), so it has to bring the page from disk (the hard drive) into RAM. A cache miss happens when the data needed is not in the cache (a small, fast memory area within the CPU), but it is still in physical memory (RAM). For example, if you run a program that uses a lot of memory, the OS might have to page in a page from disk to RAM because it's not there yet (page fault). If the program needs data that's in RAM but not in the CPU's cache",
+    "vision_prefill": {
+      "wall_s": 5.309888563,
+      "delivered": 159,
+      "fps": 29.944131239953478,
+      "p50_age_ms": 20.352281,
+      "p99_age_ms": 29.238771,
+      "offered": 159,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.845532863,
+      "delivered": 1705,
+      "fps": 29.99356174757158,
+      "p50_age_ms": 21.033952,
+      "p99_age_ms": 33.636305,
+      "offered": 1704,
+      "missed": 21,
+      "missed_pct": 1.232394366197183
+    }
+  },
+  {
+    "start_ns": 154333477913903,
+    "end_ns": 154401099075114,
+    "request": {
+      "prompt": "Question: A workshop has three shelves holding 12, 18 and 24 parts. A quarter of the parts are discarded and another 9 usable parts are added. How many usable parts are there now? State whether this data gives a whole-number answer, and explain why. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 10.800509096006863,
+    "wall_s": 67.62083258802886,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 61,
+      "prompt_ms": 10767.142,
+      "prompt_per_token_ms": 176.51052459016393,
+      "prompt_per_second": 5.6653845560874005,
+      "predicted_n": 128,
+      "predicted_ms": 56817.225,
+      "predicted_per_token_ms": 447.3797244094488,
+      "predicted_per_second": 2.235237641401881
+    },
+    "text": " 30. Why?\n\nAnswer: 30. Why?\n\nOkay, let's try to figure out this problem step by step. So, the workshop has three shelves with 12, 18, and 24 parts. First, I need to find the total number of parts before any are discarded or added. Let me add those up: 12 + 18 + . Hmm, 12 plus 18 is 30, and then 30 plus 24 is 54. So total parts initially are 54.\n\nNext, the problem says a quarter",
+    "vision_prefill": {
+      "wall_s": 10.800509096,
+      "delivered": 323,
+      "fps": 29.905997682981813,
+      "p50_age_ms": 20.104712,
+      "p99_age_ms": 31.660126,
+      "offered": 323,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.820652115,
+      "delivered": 1704,
+      "fps": 29.989096157348808,
+      "p50_age_ms": 21.04374,
+      "p99_age_ms": 34.594398,
+      "offered": 1704,
+      "missed": 31,
+      "missed_pct": 1.8192488262910798
+    }
+  },
+  {
+    "start_ns": 154401101491402,
+    "end_ns": 154463927547923,
+    "request": {
+      "prompt": "Question: Give a short, practical troubleshooting procedure for a Linux program that runs correctly on one machine but crashes on another. Explain what evidence each step collects. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.996903628023574,
+    "wall_s": 62.825525355001446,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 33,
+      "prompt_ms": 5957.757,
+      "prompt_per_token_ms": 180.5380909090909,
+      "prompt_per_second": 5.538997310565033,
+      "predicted_n": 128,
+      "predicted_ms": 56825.444,
+      "predicted_per_token_ms": 447.44444094488193,
+      "predicted_per_second": 2.234914345763845
+    },
+    "text": " \n\nWe are given that a Linux program runs correctly on one machine but crashes on another.\n We need to collect evidence at each step to help diagnose the issue.\n\n Steps:\n\n 1. Check the system logs for error messages.\n    - Evidence: Look for error messages in the system logs (e.g., /var/log/syslog, /var/log/messages, /var/log/kern.log) that might indicate the crash. Also, check the application-specific logs if available.\n\n 2. Compare the environment variables and system configurations.\n    - Evidence: Compare the environment variables (like PATH, LD_LIBRARY_PATH, etc.) and system configuration files",
+    "vision_prefill": {
+      "wall_s": 5.996903628,
+      "delivered": 179,
+      "fps": 29.84873713231531,
+      "p50_age_ms": 20.212476,
+      "p99_age_ms": 32.504066,
+      "offered": 179,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.829152893,
+      "delivered": 1704,
+      "fps": 29.984610244118073,
+      "p50_age_ms": 21.05426,
+      "p99_age_ms": 34.614151,
+      "offered": 1704,
+      "missed": 39,
+      "missed_pct": 2.288732394366197
+    }
+  },
+  {
+    "start_ns": 154463930391292,
+    "end_ns": 154526071303266,
+    "request": {
+      "prompt": "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.3005944970063865,
+    "wall_s": 62.14037310000276,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 29,
+      "prompt_ms": 5269.236,
+      "prompt_per_token_ms": 181.69779310344828,
+      "prompt_per_second": 5.50364417156491,
+      "predicted_n": 128,
+      "predicted_ms": 56836.604,
+      "predicted_per_token_ms": 447.5323149606299,
+      "predicted_per_second": 2.2344755151099456
+    },
+    "text": " A page fault occurs when the OS needs to access a memory location that is not currently in physical memory (RAM), so it has to bring the page from disk (the hard drive) into RAM. A cache miss happens when the data needed is not in the cache (a small, fast memory area within the CPU), but it is still in physical memory (RAM). For example, if you run a program that uses a lot of memory, the OS might have to page in a page from disk to RAM because it's not there yet (page fault). If the program needs data that's in RAM but not in the CPU's cache",
+    "vision_prefill": {
+      "wall_s": 5.300594497,
+      "delivered": 158,
+      "fps": 29.807977216409206,
+      "p50_age_ms": 20.229923,
+      "p99_age_ms": 31.275325,
+      "offered": 158,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.840317477,
+      "delivered": 1704,
+      "fps": 29.97872066231,
+      "p50_age_ms": 21.075559,
+      "p99_age_ms": 34.157091,
+      "offered": 1704,
+      "missed": 35,
+      "missed_pct": 2.0539906103286385
+    }
+  },
+  {
+    "start_ns": 154526074207056,
+    "end_ns": 154593677698885,
+    "request": {
+      "prompt": "Question: A workshop has three shelves holding 12, 18 and 24 parts. A quarter of the parts are discarded and another 9 usable parts are added. How many usable parts are there now? State whether this data gives a whole-number answer, and explain why. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 10.776427926000906,
+    "wall_s": 67.60306107997894,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 61,
+      "prompt_ms": 10756.589,
+      "prompt_per_token_ms": 176.33752459016392,
+      "prompt_per_second": 5.670942712415618,
+      "predicted_n": 128,
+      "predicted_ms": 56824.808,
+      "predicted_per_token_ms": 447.43943307086613,
+      "predicted_per_second": 2.234939359583934
+    },
+    "text": " 30. Why?\n\nAnswer: 30. Why?\n\nOkay, let's try to figure out this problem step by step. So, the workshop has three shelves with 12, 18, and 24 parts. First, I need to find the total number of parts before any are discarded or added. Let me add those up: 12 + 18 + . Hmm, 12 plus 18 is 30, and then 30 plus 24 is 54. So total parts initially are 54.\n\nNext, the problem says a quarter",
+    "vision_prefill": {
+      "wall_s": 10.776427926,
+      "delivered": 323,
+      "fps": 29.97282608096014,
+      "p50_age_ms": 20.074943,
+      "p99_age_ms": 31.326611,
+      "offered": 322,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.827063903,
+      "delivered": 1705,
+      "fps": 30.003309741821624,
+      "p50_age_ms": 21.040902,
+      "p99_age_ms": 33.879084,
+      "offered": 1704,
+      "missed": 31,
+      "missed_pct": 1.8192488262910798
+    }
+  },
+  {
+    "start_ns": 154593679411967,
+    "end_ns": 154656494895379,
+    "request": {
+      "prompt": "Question: Give a short, practical troubleshooting procedure for a Linux program that runs correctly on one machine but crashes on another. Explain what evidence each step collects. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.991227089019958,
+    "wall_s": 62.81512945401482,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 33,
+      "prompt_ms": 5953.626,
+      "prompt_per_token_ms": 180.4129090909091,
+      "prompt_per_second": 5.542840615114217,
+      "predicted_n": 128,
+      "predicted_ms": 56820.974,
+      "predicted_per_token_ms": 447.4092440944882,
+      "predicted_per_second": 2.235090162305208
+    },
+    "text": " \n\nWe are given that a Linux program runs correctly on one machine but crashes on another.\n We need to collect evidence at each step to help diagnose the issue.\n\n Steps:\n\n 1. Check the system logs for error messages.\n    - Evidence: Look for error messages in the system logs (e.g., /var/log/syslog, /var/log/messages, /var/log/kern.log) that might indicate the crash. Also, check the application-specific logs if available.\n\n 2. Compare the environment variables and system configurations.\n    - Evidence: Compare the environment variables (like PATH, LD_LIBRARY_PATH, etc.) and system configuration files",
+    "vision_prefill": {
+      "wall_s": 5.991227089,
+      "delivered": 179,
+      "fps": 29.877018070079036,
+      "p50_age_ms": 20.0997,
+      "p99_age_ms": 30.930426,
+      "offered": 179,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.824256323,
+      "delivered": 1704,
+      "fps": 29.987194030558648,
+      "p50_age_ms": 21.048262,
+      "p99_age_ms": 33.984319,
+      "offered": 1704,
+      "missed": 30,
+      "missed_pct": 1.7605633802816902
+    }
+  },
+  {
+    "start_ns": 154656498040252,
+    "end_ns": 154718588306097,
+    "request": {
+      "prompt": "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.267456020985264,
+    "wall_s": 62.08984134500497,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 29,
+      "prompt_ms": 5263.744,
+      "prompt_per_token_ms": 181.50841379310344,
+      "prompt_per_second": 5.5093864747221755,
+      "predicted_n": 128,
+      "predicted_ms": 56819.495,
+      "predicted_per_token_ms": 447.39759842519686,
+      "predicted_per_second": 2.235148341251537
+    },
+    "text": " A page fault occurs when the OS needs to access a memory location that is not currently in physical memory (RAM), so it has to bring the page from disk (the hard drive) into RAM. A cache miss happens when the data needed is not in the cache (a small, fast memory area within the CPU), but it is still in physical memory (RAM). For example, if you run a program that uses a lot of memory, the OS might have to page in a page from disk to RAM because it's not there yet (page fault). If the program needs data that's in RAM but not in the CPU's cache",
+    "vision_prefill": {
+      "wall_s": 5.26745602,
+      "delivered": 157,
+      "fps": 29.80565939305175,
+      "p50_age_ms": 20.141326,
+      "p99_age_ms": 32.234917,
+      "offered": 157,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.822809825,
+      "delivered": 1704,
+      "fps": 29.98795739330548,
+      "p50_age_ms": 21.060562,
+      "p99_age_ms": 34.650285,
+      "offered": 1703,
+      "missed": 41,
+      "missed_pct": 2.4075161479741634
+    }
+  },
+  {
+    "start_ns": 154718591663719,
+    "end_ns": 154786195941048,
+    "request": {
+      "prompt": "Question: A workshop has three shelves holding 12, 18 and 24 parts. A quarter of the parts are discarded and another 9 usable parts are added. How many usable parts are there now? State whether this data gives a whole-number answer, and explain why. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 10.786556209000992,
+    "wall_s": 67.60350349600776,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 61,
+      "prompt_ms": 10764.441,
+      "prompt_per_token_ms": 176.46624590163935,
+      "prompt_per_second": 5.666806107256289,
+      "predicted_n": 128,
+      "predicted_ms": 56813.995,
+      "predicted_per_token_ms": 447.3542913385827,
+      "predicted_per_second": 2.2353647195554545
+    },
+    "text": " 30. Why?\n\nAnswer: 30. Why?\n\nOkay, let's try to figure out this problem step by step. So, the workshop has three shelves with 12, 18, and 24 parts. First, I need to find the total number of parts before any are discarded or added. Let me add those up: 12 + 18 + . Hmm, 12 plus 18 is 30, and then 30 plus 24 is 54. So total parts initially are 54.\n\nNext, the problem says a quarter",
+    "vision_prefill": {
+      "wall_s": 10.786556209,
+      "delivered": 323,
+      "fps": 29.944682412213997,
+      "p50_age_ms": 20.055681,
+      "p99_age_ms": 31.108448,
+      "offered": 322,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.81772112,
+      "delivered": 1704,
+      "fps": 29.99064317277215,
+      "p50_age_ms": 21.058765,
+      "p99_age_ms": 34.683893,
+      "offered": 1704,
+      "missed": 44,
+      "missed_pct": 2.5821596244131455
+    }
+  },
+  {
+    "start_ns": 154786199567212,
+    "end_ns": 154849029087612,
+    "request": {
+      "prompt": "Question: Give a short, practical troubleshooting procedure for a Linux program that runs correctly on one machine but crashes on another. Explain what evidence each step collects. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.9793383500073105,
+    "wall_s": 62.82903702600743,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 33,
+      "prompt_ms": 5955.156,
+      "prompt_per_token_ms": 180.45927272727272,
+      "prompt_per_second": 5.541416547274329,
+      "predicted_n": 128,
+      "predicted_ms": 56846.45,
+      "predicted_per_token_ms": 447.609842519685,
+      "predicted_per_second": 2.234088496291325
+    },
+    "text": " \n\nWe are given that a Linux program runs correctly on one machine but crashes on another.\n We need to collect evidence at each step to help diagnose the issue.\n\n Steps:\n\n 1. Check the system logs for error messages.\n    - Evidence: Look for error messages in the system logs (e.g., /var/log/syslog, /var/log/messages, /var/log/kern.log) that might indicate the crash. Also, check the application-specific logs if available.\n\n 2. Compare the environment variables and system configurations.\n    - Evidence: Compare the environment variables (like PATH, LD_LIBRARY_PATH, etc.) and system configuration files",
+    "vision_prefill": {
+      "wall_s": 5.97933835,
+      "delivered": 179,
+      "fps": 29.936422647833602,
+      "p50_age_ms": 20.148485,
+      "p99_age_ms": 32.292167,
+      "offered": 178,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.85018205,
+      "delivered": 1705,
+      "fps": 29.99110888511218,
+      "p50_age_ms": 21.093884,
+      "p99_age_ms": 34.232152,
+      "offered": 1705,
+      "missed": 29,
+      "missed_pct": 1.7008797653958945
+    }
+  },
+  {
+    "start_ns": 154849033131859,
+    "end_ns": 154911124492870,
+    "request": {
+      "prompt": "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:",
+      "n_predict": 128,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.272600808995776,
+    "wall_s": 62.090973260987084,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 29,
+      "prompt_ms": 5268.83,
+      "prompt_per_token_ms": 181.68379310344827,
+      "prompt_per_second": 5.5040682656301305,
+      "predicted_n": 128,
+      "predicted_ms": 56816.825,
+      "predicted_per_token_ms": 447.3765748031496,
+      "predicted_per_second": 2.2352533778506634
+    },
+    "text": " A page fault occurs when the OS needs to access a memory location that is not currently in physical memory (RAM), so it has to bring the page from disk (the hard drive) into RAM. A cache miss happens when the data needed is not in the cache (a small, fast memory area within the CPU), but it is still in physical memory (RAM). For example, if you run a program that uses a lot of memory, the OS might have to page in a page from disk to RAM because it's not there yet (page fault). If the program needs data that's in RAM but not in the CPU's cache",
+    "vision_prefill": {
+      "wall_s": 5.272600808,
+      "delivered": 157,
+      "fps": 29.77657625090589,
+      "p50_age_ms": 20.197059,
+      "p99_age_ms": 31.310154,
+      "offered": 157,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 56.818760203,
+      "delivered": 1704,
+      "fps": 29.990094713647586,
+      "p50_age_ms": 21.067857,
+      "p99_age_ms": 34.389663,
+      "offered": 1704,
+      "missed": 31,
+      "missed_pct": 1.8192488262910798
+    }
+  }
+]

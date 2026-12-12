@@ -1,0 +1,4 @@
+planar_input=1
+head stride=8 format=2 scale=0.110443 zero=197 layout=0
+head stride=16 format=2 scale=0.101202 zero=178 layout=0
+head stride=32 format=2 scale=0.0945976 zero=177 layout=0

@@ -1,0 +1,12 @@
+{
+  "condition": "llm",
+  "vision_core": null,
+  "llm_core": 6,
+  "window_s": 30.830357051,
+  "llm": {
+    "requests": 1,
+    "ttft_s": 5.731798602006165,
+    "prefill_tok_s": 5.760719608145378,
+    "decode_tok_s": 2.5105593928813845
+  }
+}

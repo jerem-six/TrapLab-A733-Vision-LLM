@@ -1,0 +1,43 @@
+[
+  {
+    "start_ns": 154007474910157,
+    "end_ns": 154044495428825,
+    "request": {
+      "prompt": "Question: Give a short, practical troubleshooting procedure for a Linux program that runs correctly on one machine but crashes on another. Explain what evidence each step collects. Answer:",
+      "n_predict": 64,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 6.162274582980899,
+    "wall_s": 37.020132167992415,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 33,
+      "prompt_ms": 6157.968,
+      "prompt_per_token_ms": 186.6050909090909,
+      "prompt_per_second": 5.358910601678995,
+      "predicted_n": 64,
+      "predicted_ms": 30856.735,
+      "predicted_per_token_ms": 489.7894444444444,
+      "predicted_per_second": 2.04169365294157
+    },
+    "text": " \n\nWe are given that a Linux program runs correctly on one machine but crashes on another.\n We need to collect evidence at each step to help diagnose the issue.\n\n Steps:\n\n 1. Check the system logs for error messages.\n    - Evidence: Look for error messages in the system logs (e.g., /var/log",
+    "vision_prefill": {
+      "wall_s": 6.162274582,
+      "delivered": 294,
+      "fps": 47.70965592133363,
+      "p50_age_ms": 19.85509,
+      "p99_age_ms": 31.422277
+    },
+    "vision_decode": {
+      "wall_s": 30.858244086,
+      "delivered": 1424,
+      "fps": 46.14650127309256,
+      "p50_age_ms": 20.724296,
+      "p99_age_ms": 31.907651
+    }
+  }
+]

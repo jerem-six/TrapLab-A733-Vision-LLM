@@ -1,0 +1,49 @@
+[
+  {
+    "start_ns": 153631812211805,
+    "end_ns": 153665426362053,
+    "request": {
+      "prompt": "Question: Explain in plain English how an operating system distinguishes a page fault from a cache miss, and give an example of each. Answer:",
+      "n_predict": 64,
+      "temperature": 0.0,
+      "seed": 1234,
+      "cache_prompt": false,
+      "stream": true,
+      "ignore_eos": true
+    },
+    "ttft_s": 5.296074172016233,
+    "wall_s": 33.613651957013644,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 29,
+      "prompt_ms": 5291.327,
+      "prompt_per_token_ms": 182.45955172413795,
+      "prompt_per_second": 5.480666759019051,
+      "predicted_n": 64,
+      "predicted_ms": 28314.227,
+      "predicted_per_token_ms": 449.4321746031746,
+      "predicted_per_second": 2.2250298410053717
+    },
+    "text": " A page fault occurs when the OS needs to access a memory location that is not currently in physical memory (RAM), so it has to bring the page from disk (the hard drive) into RAM. A cache miss happens when the data needed is not in the cache (a small, fast memory area within the CPU),",
+    "vision_prefill": {
+      "wall_s": 5.296074172,
+      "delivered": 158,
+      "fps": 29.83341903241003,
+      "p50_age_ms": 20.293466,
+      "p99_age_ms": 29.396165,
+      "offered": 158,
+      "missed": 0,
+      "missed_pct": 0.0
+    },
+    "vision_decode": {
+      "wall_s": 28.318076076,
+      "delivered": 849,
+      "fps": 29.980850313469578,
+      "p50_age_ms": 21.109952,
+      "p99_age_ms": 31.997772,
+      "offered": 849,
+      "missed": 3,
+      "missed_pct": 0.35335689045936397
+    }
+  }
+]
